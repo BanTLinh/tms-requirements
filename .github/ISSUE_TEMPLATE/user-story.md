@@ -1,4 +1,3 @@
-
 ---
 name: User Story (UC)
 about: Mô tả một ca sử dụng của hệ thống
